@@ -66,6 +66,11 @@ const applyFilters = () => {
       });
       const views = cell.querySelector('a[href*="/analytics"]');
       if (views) views.style.display = prefs.hideMetrics ? 'none' : '';
+      // Only rows inside the post: X's photo viewer is itself a "group" around everything.
+      cell.querySelectorAll('article [role="group"]').forEach(row => {
+        const grok = Array.from(row.children).find(item => item.querySelector('[aria-label="Grok actions"]'));
+        if (grok) grok.style.display = prefs.navGrok ? 'none' : '';
+      });
     }
   });
 

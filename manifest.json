@@ -17,6 +17,18 @@
       "matches": ["*://*.x.com/*", "*://*.twitter.com/*"],
       "js": ["content.js"],
       "run_at": "document_start"
+    },
+    {
+      "matches": ["*://*.x.com/*", "*://*.twitter.com/*"],
+      "js": ["fix.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["*://*.x.com/*", "*://*.twitter.com/*"],
+      "js": ["views.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
     }
   ]
 }
